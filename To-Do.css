@@ -1,0 +1,199 @@
+@font-face {
+    font-family: Sekuya;
+    src: url(Sekuya-Regular.ttf);
+}
+body {
+    font-family: Sekuya;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image:linear-gradient(180deg, #099FD6 ,#7A7AFF ,#00D4FF);
+    margin: 0px;
+}
+
+pre {
+    font-family: Sekuya;
+}
+
+#TaskAddText {
+    border-radius: 8px;
+    transition: 0.5s ease;
+}
+
+#TaskAddText:hover {
+    box-shadow: 5px 5px black;
+}
+
+#TheDivForAddingStuff {
+    display: flex;
+    gap: 5%;
+}
+
+#AddButton {
+    border-radius: 8px;
+    transition: 0.5s ease;
+    font-family: Sekuya;
+    margin-right: 10px;
+}
+
+#AddButton:hover {
+    cursor: pointer;
+    box-shadow: 3px 3px black;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+span {
+    position: relative;
+}
+span:before {
+    position: absolute;
+    content: "";
+    bottom: -2px;
+    height: 5px;
+    width: 0px;
+    transition: 0.4s ease-in-out;
+    background-color: black;
+}
+
+span:hover:before {
+    width: 100%;
+}
+
+#MainDiv {
+    background-color: lightskyblue;
+    border-radius: 8px;
+    padding: 10px;
+    transition: 0.5s ;
+    max-width: 80vh;
+    z-index: 2;
+    position: sticky;
+}
+
+#MainDiv:hover {
+    box-shadow: 10px 10px rgb(96, 146, 177);
+}
+
+input[type="checkbox"]:checked + label{
+    text-decoration: line-through;
+}
+
+label {
+    position: relative;
+}
+label:before {
+    position: absolute;
+    content: "";
+    bottom: -2px;
+    height: 5px;
+    width: 0px;
+    transition: 0.4s ease-in-out;
+    background-color: black;
+}
+
+label:hover:before {
+    width: 100%;
+}
+
+.Remove {
+    font-family: Sekuya;
+    border: pink;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    width: auto;
+    height: auto;
+    background-color: red;
+    margin-left: 5px;
+    transition: 0.4s ease;
+}
+
+.Remove:hover {
+    box-shadow: 5px 5px;
+    cursor: pointer;
+}
+
+#MoreButton {
+    position: relative;
+    margin-left: 90%;
+    background-color: lightskyblue;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+#CloseMoreAboutMe {
+    position: relative;
+    margin-left: 95%;
+    border: none;
+    border-radius: 16px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#MoreAboutMe {
+    display: none;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+    position: absolute;
+    background-image: linear-gradient(135deg, #D609D3,#FF7ABD,#FF0011);
+    padding: 10px;
+    min-height: 30%;
+    max-width: 80%;
+    border-radius: 16px;
+    transition: 0.5s ease-out;
+    z-index: 3;
+}
+
+#MoreAboutMe:hover {
+    box-shadow: 5px 5px #7a0008;
+}
+
+hr {
+    border: 2px solid black;
+}
+
+#YouTubeLink {
+    color: white;
+    position: relative;
+    text-decoration: none;
+}
+
+#YouTubeLink:before {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    height: 3px;
+    width: 0px;
+    border-radius: 64px;
+    transition: 0.3s ease;
+    background-color: white;
+}
+
+#YouTubeLink:hover:before {
+    width: 100%;
+}
+
+#YouTubeLink:hover{
+    color:red;
+    transition: 0.4s;
+}
+
+#overlay {
+    display: none;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    position: fixed;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1;
+}
